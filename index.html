@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESMS Distributed Leadership Project Mapping Tool</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@19.2.0/index.js",
+    "react-dom/client": "https://aistudiocdn.com/react-dom@19.2.0/client.js",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<style>
+  @media print {
+    /* Hide elements that shouldn't be printed */
+    body > #root > div > header, 
+    body > #root > main .flex-col.lg\\:flex-row > aside,
+    .no-print {
+      display: none !important;
+    }
+
+    /* Reset body styles for printing */
+    body {
+      background-color: #fff !important;
+    }
+
+    /* Ensure the main content area takes up the full width */
+    main, .max-w-7xl, #root {
+      max-width: 100% !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+    
+    .printable-container {
+      margin-top: -3rem !important; /* Adjust for header removal */
+    }
+
+    /* Style project cards for printing */
+    .project-card-printable {
+      box-shadow: none !important;
+      border: 1px solid #ccc;
+      page-break-inside: avoid; /* Try to keep a project on one page */
+      break-inside: avoid;
+      margin-bottom: 2rem; /* Add space between projects on the page */
+    }
+
+    /* Remove backgrounds from tags for better printing */
+    .bg-indigo-100, .bg-emerald-100, .bg-slate-200, .bg-yellow-100, .bg-green-100, .bg-slate-50 {
+      background-color: transparent !important;
+      border: 1px solid #ddd;
+      color: #000 !important;
+    }
+
+    /* General typography improvements */
+    h1, h2, h3, h4, p, li, span, label {
+      color: #000 !important;
+    }
+  }
+</style>
+</head>
+  <body class="bg-slate-50">
+    <div id="root"></div>
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
